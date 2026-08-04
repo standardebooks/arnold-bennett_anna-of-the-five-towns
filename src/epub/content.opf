@@ -47,7 +47,7 @@
 		<meta property="authority" refines="#subject-5">LCSH</meta>
 		<meta property="term" refines="#subject-5">Unknown</meta>
 		<meta property="schema:genre">Fiction</meta>
-		<dc:abstract>A young woman struggles for independence in the shadow of her domineering father and the rigid conventions of industrial England.</dc:abstract>
+		<meta property="schema:abstract">A young woman struggles for independence in the shadow of her domineering father and the rigid conventions of industrial England.</meta>
 		<dc:description>
 			&lt;p&gt;&lt;i&gt;Anna of the Five Towns&lt;/i&gt;, first published in 1902, is one of &lt;a href="https://standardebooks.org/ebooks/arnold-bennett"&gt;Arnold Bennett’s&lt;/a&gt; earliest published works. It’s his first novel to take place in the Five Towns, a fictional district in Middle England based on the real Stoke-on-Trent, and the setting for many of his later books.&lt;/p&gt;
 			&lt;p&gt;The story takes place in an industrial district in late nineteenth-century England, where the rigid social structures and morals of the Methodist church define the area’s way of life. The novel follows Anna Tellwright, a young woman who lives with her younger sister and their authoritarian father. Her life takes a decisive turn when one day she unexpectedly inherits the fortune of her long-dead grandmother. The novel explores themes of personal autonomy, love, and social expectations, particularly as they affect women in an industrial society.&lt;/p&gt;
